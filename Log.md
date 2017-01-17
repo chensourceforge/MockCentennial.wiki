@@ -1,4 +1,5 @@
 Jan 17, 2017: Next step
+
 1) Realize that you don't have access to the "master template" from icet.  But you can create your own.  Same goes for student sample data point (you can create it yourself).
 
 2) First feature is that the system will automatically create a temporary timetable for ALL students.  Your system could automatically open up new sections to accommodate all students with respect to CORE courses (recall that new sections are only opened when there are at least 10 students registered in it).  For example, you spread the number of students evenly across sections.
