@@ -20,4 +20,4 @@ _**Weaknesses of our System:**_
 - Can take some time for the department and students to adapt to the new system.
 - Requires a overhaul of the real back end if implemented practically.
 
-_Notes to Developers: What's hosted here is a placeholder back-end for us to test out our implementations. Do not expect the code to be compatible with the real back-end. These are meant to be quick-and-dirty implementations for demonstration purposes._
+_Note: What's hosted here is a placeholder back-end for us to test out our implementations. Do not expect the code to be compatible with the real back-end. These are meant to be quick-and-dirty implementations for demonstration purposes._
