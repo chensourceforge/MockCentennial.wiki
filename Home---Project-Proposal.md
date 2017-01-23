@@ -14,10 +14,10 @@ _**Strengths of our System:**_
 - Easier to register your courses on the coming semester.
 - Completely remove the reliance on an army of advisers for students to talk about their timetable registration/changes.
 - Automated generation of a temporary timetable can easily remove the need for manual timetable changes for model route students.
+- Shows Students wait lists for courses and course availability.
+- Some term based classes are not repeated in other terms, eg. fall classes only offered in fall.
 
-_**Weaknesses of our System:**_
-- Does not account for the students who prefer manual registration of schedules.
-- Can take some time for the department and students to adapt to the new system.
-- Requires a overhaul of the real back end if implemented practically.
+_**Weakness of our System:**_
+- Currently not applicable to summer term
 
 _Note: What's hosted here is a placeholder back-end for us to test out our implementations. Do not expect the code to be compatible with the real back-end. These are meant to be quick-and-dirty implementations for demonstration purposes._
