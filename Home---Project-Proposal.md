@@ -10,4 +10,14 @@ We propose to completely fix the problems the current system has and maybe even 
 **Literacy Review:**
 Currently Centennial has no actual plans to overhaul the system as far as we know. Therefore, there isn't really a proper solution to this problem unless we modify the existing one or build a whole new system just for this problem.
 
+_**Strengths of our System:**_
+- Easier to register your courses on the coming semester.
+- Completely remove the reliance on an army of advisers for students to talk about their timetable registration/changes.
+- Automated generation of a temporary timetable can easily remove the need for manual timetable changes for model route students.
+
+_**Weaknesses of our System:**_
+- Does not account for the students who prefer manual registration of schedules.
+- Can take some time for the department and students to adapt to the new system.
+- Requires a overhaul of the real back end if implemented practically.
+
 _Notes to Developers: What's hosted here is a placeholder back-end for us to test out our implementations. Do not expect the code to be compatible with the real back-end. These are meant to be quick-and-dirty implementations for demonstration purposes._
