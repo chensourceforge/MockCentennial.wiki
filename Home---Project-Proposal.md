@@ -1,4 +1,5 @@
 ### This project aims to significantly shorten the line in front of the department's office at the beginning of every semester. 
+![](http://funding.collegestudentalliance.ca/wp-content/uploads/sites/3/2015/01/Centennial.gif)
 
 **Background:**
 Currently Centennial College has a problem with its department office during the start of the semester due to the line-up build up outside the said departments due to registration problems that spans from a simple schedule change to more complex ones like no time tables. This is all due to the current online registration system Centennial has implemented which is outdated and is considered to today standard.
