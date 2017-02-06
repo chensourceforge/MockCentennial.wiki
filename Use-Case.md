@@ -1,4 +1,6 @@
 # Navigation
+[Related Issue (No.10)](https://github.com/chensourceforge/MockCentennial/issues/10)
+
 [a.) Use Case Diagram](https://github.com/chensourceforge/MockCentennial/wiki/Use-Case#use-case-diagram)
 
 [b.) Use Case Description](https://github.com/chensourceforge/MockCentennial/wiki/Use-Case#use-case-descriptions)
