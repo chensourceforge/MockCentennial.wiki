@@ -21,3 +21,5 @@ _**Weakness of our System:**_
 - Currently not applicable to summer term
 
 _Note: What's hosted here is a placeholder back-end for us to test out our implementations. Do not expect the code to be compatible with the real back-end. These are meant to be quick-and-dirty implementations for demonstration purposes._
+
+[Related Issue (No.10)](https://github.com/chensourceforge/MockCentennial/issues/10)
