@@ -1,7 +1,11 @@
+# Navigation
+[a.) Use Case Diagram](https://github.com/chensourceforge/MockCentennial/wiki/Use-Case#use-case-diagram)
+[b.) Use Case Description](https://github.com/chensourceforge/MockCentennial/wiki/Use-Case#use-case-descriptions)
+
 # Use Case Diagram
 ![Use Case Diagram](https://s29.postimg.org/sy8inrobr/Use_Case_Diagram.png)
 
-# Use Case Descriptions
+# Use Case Descriptions 
 | No.        | Actor           | Goal Use Case  | Include | Priority | Brief Description |
 | -----------|:---------------:|:--------------:|:---------:|:---------|:-----------------:|
 | UC01       | Student  Admin       | Modify Timetable | -Login| High   | Student can add, change, or drop a class. |
