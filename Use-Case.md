@@ -23,4 +23,6 @@
 | UC06       | System        | Auto Generate Timetable   |           | Medium   | Automatically generate a timetable before a semester for a student if they are on the model route. |
 | UC07       | System        | Automate Waitlist   |           | Medium   | Assign students adding a full section to a wait list of other students also waiting for the same section then appeal for a new section if a specific course has more than 10 students at the wait list. |
 | UC08       | Admin        | Approve New Section   | -Login| Medium   | Allows the admin to approve sections appealed sections from the system |
+| UC09       | Student | Registration   |   | Medium   | Allow the student to get a user id and password to access most of the systems functionality.|
+
 
